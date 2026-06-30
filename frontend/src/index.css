@@ -1,0 +1,57 @@
+:root {
+  --bakery-primary: #8b4513;
+  --bakery-accent: #d4a574;
+  --bakery-bg: #fff8f0;
+}
+
+body {
+  background-color: var(--bakery-bg);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: var(--bakery-primary) !important;
+}
+
+.btn-bakery {
+  background-color: var(--bakery-primary);
+  border-color: var(--bakery-primary);
+  color: white;
+}
+
+.btn-bakery:hover {
+  background-color: #6d3610;
+  border-color: #6d3610;
+  color: white;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.status-badge {
+  font-size: 0.85rem;
+  padding: 0.35em 0.65em;
+}
+
+.hero {
+  background: linear-gradient(135deg, #fff8f0 0%, #f5e6d3 100%);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  border-left: 4px solid var(--bakery-primary);
+}
+
+.cart-item {
+  border-bottom: 1px solid #eee;
+  padding: 0.75rem 0;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
